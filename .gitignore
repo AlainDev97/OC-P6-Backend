@@ -24,3 +24,6 @@ coverage/
 # OS
 .DS_Store
 Thumbs.db
+
+# Generated test reports
+test-results/
